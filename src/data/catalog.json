@@ -1,0 +1,162 @@
+{
+  "store": {
+    "name": "رويال يو سي",
+    "tagline": "شحن شدات ببجي موبايل في مصر بالـ ID فقط بسرعة وأمان",
+    "phoneDisplay": "01062757932",
+    "whatsappIntl": "201062757932",
+    "workingHours": "يومياً من 10 صباحاً حتى 2 بعد منتصف الليل (بتوقيت القاهرة)",
+    "deliveryWindow": "خلال 3 إلى 10 دقائق بعد تأكيد الدفع"
+  },
+  "categories": [
+    { "id": "all", "label": "كل الباقات" },
+    { "id": "uc", "label": "باقات الشدات" },
+    { "id": "royalpass", "label": "عروض الرويال باس" }
+  ],
+  "packages": [
+    {
+      "id": "uc-60",
+      "category": "uc",
+      "title": "60 UC",
+      "ucAmount": 60,
+      "bonusText": "باقة البداية السريعة",
+      "priceEgp": 45,
+      "oldPriceEgp": null,
+      "highlightLabel": null,
+      "featured": false,
+      "image": "/src/assets/images/uc_pack_starter_1797519210255.jpg"
+    },
+    {
+      "id": "uc-325",
+      "category": "uc",
+      "title": "325 UC",
+      "ucAmount": 325,
+      "bonusText": "300 شدة + 25 شدة إضافية مجاناً",
+      "priceEgp": 225,
+      "oldPriceEgp": 250,
+      "highlightLabel": "طلب مرتفع",
+      "featured": false,
+      "image": "/src/assets/images/uc_pack_starter_1797519210255.jpg"
+    },
+    {
+      "id": "uc-660",
+      "category": "uc",
+      "title": "660 UC",
+      "ucAmount": 660,
+      "bonusText": "600 شدة + 60 شدة مجاناً (تكفي تفعيل الرويال باس)",
+      "priceEgp": 445,
+      "oldPriceEgp": 490,
+      "highlightLabel": "الأكثر مبيعاً",
+      "featured": true,
+      "image": "/src/assets/images/uc_pack_medium_1797519212445.jpg"
+    },
+    {
+      "id": "uc-1800",
+      "category": "uc",
+      "title": "1800 UC",
+      "ucAmount": 1800,
+      "bonusText": "1500 شدة + 300 شدة إضافية مجاناً",
+      "priceEgp": 1150,
+      "oldPriceEgp": 1250,
+      "highlightLabel": "أفضل قيمة",
+      "featured": false,
+      "image": "/src/assets/images/uc_pack_medium_1797519212445.jpg"
+    },
+    {
+      "id": "uc-3850",
+      "category": "uc",
+      "title": "3850 UC",
+      "ucAmount": 3850,
+      "bonusText": "3000 شدة + 850 شدة إضافية مجاناً",
+      "priceEgp": 2290,
+      "oldPriceEgp": 2490,
+      "highlightLabel": null,
+      "featured": false,
+      "image": "/src/assets/images/uc_pack_mega_1797519213314.jpg"
+    },
+    {
+      "id": "uc-8100",
+      "category": "uc",
+      "title": "8100 UC",
+      "ucAmount": 8100,
+      "bonusText": "6000 شدة + 2100 شدة إضافية مجاناً",
+      "priceEgp": 4550,
+      "oldPriceEgp": 4900,
+      "highlightLabel": "عرض محدود",
+      "featured": false,
+      "image": "/src/assets/images/uc_pack_mega_1797519213314.jpg"
+    },
+    {
+      "id": "rp-standard",
+      "category": "royalpass",
+      "title": "تفعيل رويال باس عادي (660 UC)",
+      "ucAmount": 660,
+      "bonusText": "يشمل شحن 660 شدة لتفعيل الرويال باس الكامل",
+      "priceEgp": 445,
+      "oldPriceEgp": 490,
+      "highlightLabel": "الأكثر طلباً للموسم",
+      "featured": true,
+      "image": "/src/assets/images/uc_royal_pass_1797519213234.jpg"
+    },
+    {
+      "id": "rp-plus",
+      "category": "royalpass",
+      "title": "تفعيل رويال باس بلس (1800 UC)",
+      "ucAmount": 1800,
+      "bonusText": "1500 + 300 شدة لتفعيل بلس والترقية السريعة",
+      "priceEgp": 1150,
+      "oldPriceEgp": 1250,
+      "highlightLabel": "باقة الترقية",
+      "featured": false,
+      "image": "/src/assets/images/uc_royal_pass_1797519213234.jpg"
+    }
+  ],
+  "paymentMethods": [
+    {
+      "id": "vodafone-cash",
+      "name": "فودافون كاش",
+      "detail": "تحويل فوري على المحفظة"
+    },
+    {
+      "id": "instapay",
+      "name": "إنستا باي (InstaPay)",
+      "detail": "تحويل لحظي بدون رسوم إضافية"
+    },
+    {
+      "id": "etisalat-orange",
+      "name": "اتصالات كاش وأورنج كاش",
+      "detail": "جميع المحافظ الإلكترونية في مصر"
+    },
+    {
+      "id": "bank-transfer",
+      "name": "تحويل بنكي محلي",
+      "detail": "متاح للباقات الكبيرة والمخصصّة"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-password",
+      "question": "هل أحتاج لإعطاء كلمة السر أو الإيميل للشحن؟",
+      "answer": "لا إطلاقاً. الشحن يتم عن طريق رقم الآي دي (Player ID) فقط، ولا نطلب أبداً البريد الإلكتروني أو كلمة المرور أو أي أكواد تحقق، مما يضمن أمان حسابك بنسبة 100%."
+    },
+    {
+      "id": "faq-speed",
+      "question": "كم يستغرق وصول الشدات للحساب؟",
+      "answer": "يتم تنفيذ الطلب وإضافة الشدات مباشرة إلى حسابك خلال 3 إلى 10 دقائق فقط بعد تأكيد التحويل في محادثة واتساب."
+    },
+    {
+      "id": "faq-wrong-id",
+      "question": "ماذا أفعل إذا كتبت رقم الـ ID بشكل خاطئ؟",
+      "answer": "قبل إتمام الشحن نقوم بمراجعة اسم الحساب المرتبط برقم الـ ID وتأكيده معك في محادثة واتساب. إذا اكتشفت خطأً قبل التنفيذ راسلنا فوراً لتعديله، أما بعد إتمام الشحن فلا يمكن التراجع عن العملية."
+    },
+    {
+      "id": "faq-hours",
+      "question": "ما هي ساعات العمل والرد عبر واتساب؟",
+      "answer": "فريقنا متواجد يومياً من الساعة 10 صباحاً وحتى 2 بعد منتصف الليل بتوقيت القاهرة للرد الفوري وتنفيذ جميع الطلبات."
+    },
+    {
+      "id": "faq-offers",
+      "question": "كيف أعرف أحدث العروض وتحديثات الأسعار؟",
+      "answer": "يتم تحديث جميع الباقات والأسعار مباشرة على هذه الصفحة أولاً بأول، ويمكنك أيضاً سؤالنا على واتساب قبل الدفع للتأكد من عروض الكميات الكبيرة."
+    }
+  ]
+}
